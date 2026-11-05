@@ -1,0 +1,11 @@
+{
+ "name": "toefl-minimal-pairs",
+ "title": "Minimal Pairs Trainer",
+ "exam": "TOEFL",
+ "area": "TOEFL Speaking and Writing",
+ "desc": "Hear one of two close words, such as ship and sheep, and pick which, to sharpen sounds.",
+ "content": [
+  "minimal_pairs.json"
+ ],
+ "n": 71
+}
